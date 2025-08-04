@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 16px;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+}
+
+.header p {
+    font-size: 14px;
+    color: #666;
+    margin: 4px 0 0;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.btn {
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-enable {
+    background-color: #1877f2;
+    color: white;
+}
+
+.btn-enable:hover:not(:disabled) {
+    background-color: #1659c7;
+}
+
+.btn-disable {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-disable:hover:not(:disabled) {
+    background-color: #b02a37;
+}
+
+.status {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.status.success {
+    background-color: #e6f4ea;
+    color: #2e7d32;
+}
+
+.status.error {
+    background-color: #fdeded;
+    color: #d32f2f;
+}
+
+.status.normal {
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+.spinner {
+    display: none;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.spinner.active {
+    display: block;
+}
+
+.spinner div {
+    display: inline-block;
+    font-size: 24px;
+    color: #1877f2;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
